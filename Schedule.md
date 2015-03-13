@@ -1,3 +1,7 @@
+[Home](https://github.com/ambarket/botbattle/wiki)
+
+[Next Steps](https://github.com/ambarket/botbattle/wiki/Next Steps)
+
 #Milestones	                  &nbsp;                   Start &nbsp; &nbsp; &nbsp;	    Finish                        
 					
 #Week 1	           &nbsp; &nbsp;                                   12-Feb	&nbsp; &nbsp;      19-Feb			
