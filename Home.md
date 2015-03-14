@@ -5,3 +5,5 @@ Bot!Battle! is an application designed to support and encourage students to gain
 [Next Steps](https://github.com/ambarket/botbattle/wiki/Next-Steps)
 
 [Schedule](https://github.com/ambarket/botbattle/wiki/Schedule)
+
+[test arena connection tracking](https://github.com/ambarket/botbattle/wiki/Test-Arena-connection-management-and-tracking-discussion)
