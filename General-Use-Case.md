@@ -1,4 +1,4 @@
-<pre>
+
         Game Management Area
             Just list all information about the game module and allow the admin to upload a new rules.html.
             
@@ -39,4 +39,4 @@
         Clicking the remove from public button deletes the tournament from the public folder(In case he checked it by accident)
         Clicking the download button creates a zip archive of the tournament webpage and initiates a file download (nice and probably not 
         terribly difficult but definitively a low requirement as the admin can get to this manually through the file system) 
-       </pre>
+      
