@@ -1,6 +1,4 @@
-[Home](https://github.com/ambarket/botbattle/wiki)   
-
- General Use
+    General Use
         Navigate to the root url of the site. 
         You see the Public Portal this consists of…
             A login link
@@ -57,7 +55,7 @@
                                  A download button (low priority)
                         Clicking on the indicator (b.iii) brings up a page that shows the user list for the tournament and whether or not each user has uploaded a bot yet and the date and time that they did so and maybe a count of fails (compile) because he hates when people don’t test. (Seems like this would be quite nice for Blum to know who has and has not uploaded a bot and provide assistance to those who are lagging or struggling more than others) but is certainly a low or medium requirement.
                         Clicking the edit user list button brings up a page that allows you to add additional users manually to the tournament in case you missed them, and delete individual users from the tournament. (probably could be integrated with the list described for the indicator button)
-                        Clicking on the run button causes the node program to collect all necessary data and make a call to the gamewrapper’s runTournament method. If everything was successful a success  code is sent back to the node program at which point the tournament is updated to have a public checkbox and a display button that links to the tournament. If there was an error running the tournament, we messed up.
+                        Clicking on the run button causes the node program to collect all necessary data and make a call to the gamewrapper’s runTournament method. If everything was successful a success  code is sent back to the node program at which point the tournament is updated to have a public checkbox and a display button that links to the tournament. If there was an error running the tournament, we fucked up.
                         Clicking the link to the tournament page displays the webpage generated from running the tournament and allows the admin to click through game by game or round by round of the tournament.
                         These results will be copied into the public tournaments folder when the admin clicks the copy to public button. This button is then changed to the delete from public button after successful copying. The results also remain in the private tournaments folder after this action. 
                         Clicking the remove from public button deletes the tournament from the public folder(In case he checked it by accident)
