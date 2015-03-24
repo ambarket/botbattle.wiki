@@ -1,4 +1,6 @@
-    General Use
+[Home](https://github.com/ambarket/botbattle/wiki)   
+
+ General Use
         Navigate to the root url of the site. 
         You see the Public Portal this consists of…
             A login link
